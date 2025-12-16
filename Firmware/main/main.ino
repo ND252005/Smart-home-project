@@ -1,8 +1,8 @@
 #include <WiFi.h>
 #include <WiFiManager.h>
 #include <ArduinoJson.h>
-#include <config.h>
 #include <MQTTProtocol.h>
+#include "config.h"
 
 #ifdef MAIN_SENSOR
 	#include <TFT_eSPI.h>
@@ -75,10 +75,10 @@ void setup() {
 		pinMode(device_pin[i], OUTPUT);
 		pinMode(read_pin[i], INPUT);
 	}
-// --- SETUP KÊNH 1 ---
-  attachInterrupt(digitalPinToInterrupt(read_pin[0]), onChange1, RISING);
-  // --- SETUP KÊNH 2 ---
-  attachInterrupt(digitalPinToInterrupt(read_pin[1]), onChange2, RISING);
+	// --- SETUP KÊNH 1 ---
+  	attachInterrupt(digitalPinToInterrupt(read_pin[0]), onChange1, RISING);
+  	// --- SETUP KÊNH 2 ---
+  	attachInterrupt(digitalPinToInterrupt(read_pin[1]), onChange2, RISING);
 #endif
 
 

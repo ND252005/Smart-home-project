@@ -1,0 +1,8 @@
+# Bỏ qua thư mục ảo và file rác
+venv/
+__pycache__/
+*.pyc
+
+# Bỏ qua file config
+.env
+Firmware/main/config.h

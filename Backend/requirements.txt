@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-dotenv
+paho-mqtt==1.6.1
+bcrypt
+pydantic==2.5.3
+pydantic-settings==2.1.0
+email-validator
+fastapi-mail==1.4.1
