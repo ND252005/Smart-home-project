@@ -41,10 +41,10 @@ Dự án hệ thống nhà thông minh toàn diện bao gồm **Firmware** (ESP3
 
 Server được đóng gói hoàn toàn trong Docker, giúp việc cài đặt trở nên đơn giản trên mọi máy tính.
 
-**Yêu cầu:** 
-    Máy tính đã cài đặt [Docker Desktop](https://www.docker.com/).
-    Cài WSL (Windows Subsystem for Linux) nếu sử dụng hệ điều hành Window.
-    Build được project đơn giản bằng docker.
+#### Yêu cầu
+1.  Máy tính đã cài đặt [Docker Desktop](https://www.docker.com/).
+2.  Cài WSL (Windows Subsystem for Linux) nếu sử dụng hệ điều hành Window.
+3.  Build được project đơn giản bằng docker.
 
 #### Bước 1: Cấu hình biến môi trường
 Tại thư mục gốc của dự án:
@@ -64,7 +64,7 @@ docker-compose up -d --build
 #Lệnh này sẽ tự động tạo Database, cài đặt thư viện và khởi chạy API Server.
 ```
 #### Bước 3: Kiểm tra hoạt động
-    Truy cập Swagger UI để test API tại địa chỉ: 👉 http://localhost:8080/docs
+Truy cập Swagger UI để test API tại địa chỉ: http://localhost:8080/docs.
 
 ---
 
