@@ -64,8 +64,10 @@ docker-compose up -d --build
 #Lệnh này sẽ tự động tạo Database, cài đặt thư viện và khởi chạy API Server.
 ```
 #### Bước 3: Kiểm tra hoạt động
-Truy cập Swagger UI để test API tại địa chỉ: 👉 http://localhost:8080/docs
+    Truy cập Swagger UI để test API tại địa chỉ: 👉 http://localhost:8080/docs
+
 ---
+
 ### 3️⃣ Sử dụng Giao diện (Frontend)
 Giao diện Web được thiết kế để kết nối trực tiếp với API Backend.
 1.  Đảm bảo Backend đã chạy (đã thực hiện xong bước 2 ở trên).
